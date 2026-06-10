@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCorp | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container glass-panel" id="dashboard-content">
+        <div class="nav">
+            <div class="logo">🔒 SecureCorp</div>
+            <a href="index.html" class="primary-btn" style="width: auto; margin-top: 0; padding: 0.5rem 1rem;">Logout</a>
+        </div>
+        
+        <h2 class="welcome-msg" style="text-align: left;">Welcome back, <span id="user-role">User</span></h2>
+        <p class="subtitle" style="text-align: left;">Secure employee intranet portal.</p>
+        
+        <div class="search-box">
+            <form action="dashboard.html" method="GET" style="display: flex; gap: 1rem; width: 100%;">
+                <input type="text" name="query" placeholder="Search employee directory..." style="flex-grow: 1;">
+                <button type="submit" class="primary-btn" style="margin-top: 0; width: auto;">Search</button>
+            </form>
+        </div>
+
+        <div class="content-area" id="search-results">
+            <p>Recent Company Announcements:</p>
+            <ul>
+                <li>Q3 Earnings report is now available.</li>
+                <li>Reminder: IT will never ask for your password.</li>
+            </ul>
+        </div>
+
+        <!-- This link only shows if the role cookie is 'admin' -->
+        <div id="admin-link" class="hidden">
+            <a href="admin_panel.html" class="primary-btn danger-area danger-text">Access Admin Panel</a>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCorp | Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- TODO for Dev Team: Remove the old /admin_panel.html route once the new backend is live -->
+    <!-- TODO: Also remember to remove the hardcoded test credentials from app.js before production! -->
+    
+    <div class="login-container glass-panel">
+        <div class="logo">🔒 SecureCorp</div>
+        <h2>Employee Login</h2>
+        <p class="subtitle">Enter your credentials to access the internal dashboard.</p>
+        
+        <form id="login-form">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" autocomplete="off" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" required>
+            </div>
+            <div id="login-error" class="error-msg hidden">Invalid credentials.</div>
+            <button type="submit" class="primary-btn">Authenticate</button>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

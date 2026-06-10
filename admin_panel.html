@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureCorp | Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container glass-panel danger-area">
+        <div class="nav" style="border-bottom-color: rgba(239, 68, 68, 0.3);">
+            <div class="logo danger-text">🚨 SecureCorp Admin</div>
+            <a href="dashboard.html" class="primary-btn" style="width: auto; margin-top: 0; padding: 0.5rem 1rem;">Back</a>
+        </div>
+        
+        <h2 class="danger-text" style="text-align: left;">Classified Information</h2>
+        <p class="subtitle" style="text-align: left;">Top Secret clearance required. All actions are logged.</p>
+        
+        <div class="content-area">
+            <h3>Secret Flag:</h3>
+            <p style="font-family: monospace; font-size: 1.2rem; background: #000; padding: 1rem; margin-top: 0.5rem; color: #10b981; border-radius: 8px;">FLAG{1ns3cur3_d1r3ct_0bj3ct_r3f3r3nc3}</p>
+        </div>
+        
+        <div class="content-area">
+            <h3>Server Logs (Simulated)</h3>
+            <pre style="font-family: monospace; font-size: 0.8rem; color: var(--text-secondary); overflow-x: auto;">
+[INFO] Admin logged in from 192.168.1.55
+[WARN] Failed login attempt for user 'root'
+[INFO] Backup database complete
+            </pre>
+        </div>
+    </div>
+</body>
+</html>
